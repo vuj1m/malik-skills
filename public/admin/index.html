@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f8ff" />
+    <meta name="description" content="الدخول إلى لوحة المالك لإدارة مكتبة مهارات مالك." />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>دخول المالك | Malik Skills</title>
+    <link rel="icon" href="/assets/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/admin/admin.css" />
+    <script src="/admin/admin.js" type="module"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wide head">
+        <a class="brand" dir="ltr" href="/" aria-label="مكتبة مالك"
+          ><img src="/assets/mark.svg" width="42" height="39" alt="" /><span
+            >Malik<span>Skills</span></span
+          ></a
+        >
+        <div class="head-actions">
+          <a class="home" href="/">عرض المكتبة</a
+          ><button type="button" class="button" id="leave" hidden>خروج</button>
+        </div>
+      </div>
+    </header>
+    <main class="wide">
+      <div id="waiting" class="loading"><span></span>جارٍ التحقّق من الجلسة…</div>
+      <section class="login" hidden>
+        <div class="emblem">
+          <svg aria-hidden="true"><use href="/assets/icons.svg#lock" /></svg>
+        </div>
+        <h1>دخول المالك</h1>
+        <p>أدخل مفتاحك الخاص لإدارة المهارات.</p>
+        <form id="login" method="post" action="/owner-signin">
+          <input type="text" value="مالك" autocomplete="username" hidden />
+          <label for="ownerKey">مفتاح الدخول</label>
+          <input
+            id="ownerKey"
+            type="password"
+            placeholder="الصق المفتاح هنا"
+            autocomplete="current-password"
+            dir="ltr"
+            required
+            maxlength="150"
+          />
+          <p role="alert" id="loginError"></p>
+          <button class="button primary">
+            <svg aria-hidden="true"><use href="/assets/icons.svg#key" /></svg>دخول لوحة الإدارة
+          </button>
+        </form>
+        <a class="home" href="/">العودة للمكتبة</a>
+      </section>
+      <section id="board" hidden>
+        <div class="boxhead">
+          <div>
+            <span class="eyebrow">إدارة المكتبة</span>
+            <h1>أهلًا يا مالك</h1>
+          </div>
+        </div>
+        <div class="panes">
+          <form id="editor" class="panel" method="post">
+            <div class="editor-line">
+              <h2 id="editTitle">إضافة مهارة</h2>
+              <button id="cancelEdit" class="home" type="button" hidden>إلغاء التعديل</button>
+            </div>
+            <label for="file" id="drop" class="upload"
+              ><input type="file" id="file" accept=".zip,.md" required /><svg aria-hidden="true">
+                <use href="/assets/icons.svg#cloud" /></svg
+              ><strong id="fileLabel">اختر ملف المهارة أو اسحبه هنا</strong
+              ><small id="fileHint">حزمة ZIP حتى 18 ميجابايت أو ملف SKILL.md حتى 1 ميجابايت</small></label
+            >
+            <label for="name">اسم المهارة</label
+            ><input
+              id="name"
+              type="text"
+              placeholder="يُقترح تلقائيًا من اسم الملف"
+              dir="auto"
+              maxlength="70"
+              required
+            />
+            <div class="editor-line">
+              <label for="description">وصف المهارة</label
+              ><output for="description" dir="ltr" id="counter">0 / 600</output>
+            </div>
+            <textarea
+              id="description"
+              dir="auto"
+              required
+              maxlength="600"
+              rows="4"
+              placeholder="اكتب وصفًا يوضّح للزائر كيف يستفيد من المهارة..."
+            ></textarea>
+            <progress id="progress" value="0" max="100" aria-label="حالة الرفع" hidden></progress>
+            <p id="progressLabel" role="status"></p>
+            <p id="editorError" role="alert"></p>
+            <button class="button primary" id="publish">
+              <svg aria-hidden="true"><use href="/assets/icons.svg#cloud" /></svg
+              ><span>رفع ونشر المهارة</span>
+            </button>
+          </form>
+          <section class="panel collection">
+            <div class="editor-line">
+              <h2>مهاراتك</h2>
+              <span id="count" class="tag"></span>
+            </div>
+            <p class="small">عدّل التفاصيل أو أخفِ مهارة عن الزوّار مؤقتًا.</p>
+            <div id="mine"></div>
+          </section>
+        </div>
+      </section>
+      <noscript>فعّل جافاسكربت للدخول إلى لوحة الإدارة.</noscript>
+    </main>
+    <div role="status" class="toast" hidden></div>
+  </body>
+</html>

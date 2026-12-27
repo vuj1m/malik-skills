@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>مكتبة مهارات مالك | Malik Skills</title>
+    <meta
+      name="description"
+      content="حمّل مهارات مالك المجانية لاستخدامها في ChatGPT، وجرّب Malik Web لتصميم المواقع بالعربية والإنجليزية."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="مكتبة مهارات مالك" />
+    <meta property="og:description" content="حمّل مهارة Malik Web وأضفها إلى ChatGPT لتبني موقعك الخاص." />
+    <meta property="og:image" content="https://malik-skills.netlify.app/assets/images/folder.webp" />
+    <link rel="icon" href="/assets/mark.svg" />
+    <link
+      rel="preload"
+      href="/assets/fonts/readex-pro-arabic-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/library.js"></script>
+  </head>
+  <body id="top">
+    <a href="#skills" class="skip">تخطّ إلى المهارات</a>
+    <header class="topbar">
+      <div class="wide head">
+        <a class="brand" href="#top" dir="ltr" aria-label="مكتبة مهارات مالك، الرئيسية"
+          ><img src="/assets/mark.svg" alt="" width="42" height="39" /><span
+            >Malik<span>Skills</span></span
+          ></a
+        >
+        <nav id="menu" aria-label="التنقل الرئيسي">
+          <a href="#skills" aria-current="location">المهارات</a><a href="#guide">طريقة التثبيت</a
+          ><a href="#faq">أسئلة شائعة</a>
+        </nav>
+        <div class="head-actions">
+          <button class="button share" type="button" id="share" aria-label="مشاركة المكتبة">
+            <svg aria-hidden="true"><use href="/assets/icons.svg#share" /></svg><span>مشاركة المكتبة</span>
+          </button>
+          <button
+            class="menu-toggle icon-button"
+            aria-label="القائمة"
+            aria-controls="menu"
+            aria-expanded="false"
+            type="button"
+          >
+            <svg aria-hidden="true"><use href="/assets/icons.svg#menu" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div class="wide intro">
+          <div class="lead">
+            <div class="kicker">
+              <svg aria-hidden="true"><use href="/assets/icons.svg#spark" /></svg> مهارات
+              <bdi dir="ltr">ChatGPT</bdi>
+            </div>
+            <h1 id="headline">
+              مكتبة مهارات
+              <span
+                >مالك<svg aria-hidden="true" viewBox="0 0 178 22" preserveAspectRatio="none">
+                  <path
+                    d="M6 17 Q79 -5 172 10 Q111 7 47 18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="5.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+              ></span>
+            </h1>
+            <p>
+              حمّل المهارة اللي تحتاجها مجانًا، وأضفها إلى <bdi dir="ltr">ChatGPT</bdi> عشان تنجز مشروعك
+              خطوة بخطوة.
+            </p>
+          </div>
+          <div class="visual" aria-hidden="true">
+            <span class="orbit"></span>
+            <div class="floor"></div>
+            <img src="/assets/images/folder.webp" alt="" width="1040" height="736" fetchpriority="high" />
+          </div>
+          <div role="search" class="searchbox">
+            <svg aria-hidden="true"><use href="/assets/icons.svg#search" /></svg>
+            <input
+              type="search"
+              id="query"
+              placeholder="ابحث عن مهارة..."
+              autocomplete="off"
+              aria-label="ابحث باسم المهارة أو وصفها"
+            />
+            <kbd aria-hidden="true">/</kbd>
+            <button class="icon-button" id="clear" aria-label="مسح البحث" hidden type="button">
+              <svg aria-hidden="true"><use href="/assets/icons.svg#close" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="wide library" id="skills" aria-labelledby="sectionTitle">
+        <div class="section-line">
+          <h2 id="sectionTitle">
+            <svg aria-hidden="true"><use href="/assets/icons.svg#grid" /></svg><span>المهارات المتاحة</span>
+          </h2>
+          <label class="select"
+            ><svg aria-hidden="true"><use href="/assets/icons.svg#sort" /></svg
+            ><select id="sort" aria-label="ترتيب المهارات">
+              <option value="new">الأحدث أولًا</option>
+              <option value="old">الأقدم أولًا</option>
+              <option value="small">الأصغر حجمًا</option></select
+            ><svg aria-hidden="true"><use href="/assets/icons.svg#chev" /></svg
+          ></label>
+        </div>
+        <div id="items" class="items" aria-live="polite" aria-busy="true">
+          <div class="loading"><span></span> جارٍ فتح المكتبة…</div>
+        </div>
+        <noscript
+          >فعّل جافاسكربت لعرض المكتبة. <a href="/api/download/malik-web">تحميل Malik Web</a></noscript
+        >
+      </section>
+      <section class="wide guide" id="guide" aria-labelledby="guideTitle">
+        <h2 id="guideTitle">
+          <svg aria-hidden="true"><use href="/assets/icons.svg#book" /></svg>كيف تثبّت المهارة؟
+        </h2>
+        <ol class="steps">
+          <li>
+            <span>01</span>
+            <h3>حمّل الملف</h3>
+            <p>اضغط «تحميل المهارة» واحفظ الملف على جهازك. راجع محتواه قبل تثبيته.</p>
+          </li>
+          <li>
+            <span>02</span>
+            <h3>أضِف المهارة</h3>
+            <p>
+              افتح <bdi>ChatGPT</bdi> من الكمبيوتر، واضغط على حسابك ثم «المهارات» <bdi>(Skills)</bdi>. اختر
+              «إضافة» ثم «رفع من الكمبيوتر» وحدد الملف.
+            </p>
+          </li>
+          <li>
+            <span>03</span>
+            <h3>جرّبها في محادثة</h3>
+            <p>
+              بعد اكتمال الفحص، افتح محادثة جديدة واكتب <bdi dir="ltr">@</bdi>، ثم اختر اسم المهارة واشرح
+              فكرتك.
+            </p>
+          </li>
+        </ol>
+      </section>
+      <section class="wide faq" id="faq" aria-labelledby="faqTitle">
+        <h2 id="faqTitle">أسئلة شائعة</h2>
+        <div class="questions">
+          <details>
+            <summary>إيش هي المهارة؟</summary>
+            <p>
+              ملف فيه تعليمات وأمثلة وأدوات تساعد <bdi>ChatGPT</bdi> على إنجاز مهمة محددة. مثلًا، تجمع مهارة
+              <bdi>Malik Web</bdi> إرشادات للتصميم وكتابة الكود وفحص الموقع على مقاسات مختلفة.
+            </p>
+          </details>
+          <details>
+            <summary>هل أحتاج إلى حساب للتحميل؟</summary>
+            <p>
+              تقدر تحمّل المهارات من المكتبة مجانًا وبدون تسجيل. لاستخدامها داخل <bdi>ChatGPT</bdi> تحتاج
+              إلى حساب يدعم إضافة المهارات.
+            </p>
+          </details>
+          <details>
+            <summary>ما ظهر لي خيار المهارات، إيش أعمل؟</summary>
+            <p>
+              جرّب من متصفح الكمبيوتر وتأكد من إعدادات حسابك ومساحة عملك. اقرأ
+              <a
+                aria-label="دليل المهارات في ChatGPT"
+                href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt"
+                target="_blank"
+                rel="noopener noreferrer"
+                >دليل المهارات في ChatGPT</a
+              >
+              للاطلاع على خيارات الإضافة والتوفّر.
+            </p>
+          </details>
+          <details>
+            <summary>كيف أستخدم <bdi>Malik Web</bdi> لتصميم موقعي؟</summary>
+            <p>
+              أرسل رابط موقع يعجبك مع معلومات مشروعك والألوان والمحتوى اللي تحتاجه. وضّح أي جزء من المرجع
+              أعجبك، ثم راجع الكود والنتيجة على الجوال والكمبيوتر قبل النشر.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wide foot">
+        <a class="brand" href="#top" dir="ltr" aria-label="العودة إلى أعلى المكتبة"
+          ><img src="/assets/mark.svg" width="34" height="31" alt="" /><span
+            >Malik<span>Skills</span></span
+          ></a
+        >
+        <p>© 2026 مالك</p>
+        <a href="/admin/" class="admin-link"
+          ><svg aria-hidden="true"><use href="/assets/icons.svg#lock" /></svg>دخول المالك</a
+        >
+      </div>
+    </footer>
+    <div role="status" class="toast" hidden></div>
+    <dialog id="shareDialog" aria-labelledby="shareTitle">
+      <div class="dialogHeader">
+        <h2 id="shareTitle">مشاركة المكتبة</h2>
+        <button class="icon-button" aria-label="إغلاق">
+          <svg aria-hidden="true"><use href="/assets/icons.svg#close" /></svg>
+        </button>
+      </div>
+      <label for="linkField">انسخ الرابط وشاركه مع من تريد</label
+      ><input dir="ltr" id="linkField" readonly />
+      <button id="copyLink" class="button primary">
+        <svg aria-hidden="true"><use href="/assets/icons.svg#copy" /></svg>نسخ الرابط</button
+      ><small role="status" id="manualCopy"></small>
+    </dialog>
+  </body>
+</html>
